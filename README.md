@@ -1,3 +1,6 @@
+# ARCHIVED
+No longer maintained. Last worked on or test May 2023
+
 # cvelookup
 cvelookup is a python3 script used to lookup CVEs from nvd.nist.gov via version 2.0 of their API.  It performs lookups through a user prompt or bulk lookups by extracting CVEs from PDF or text files.  
 
